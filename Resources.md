@@ -9,3 +9,5 @@
    - https://www.democracy.earth/
 - Modern monetary theory
    - http://neweconomicperspectives.org/modern-monetary-theory-primer.html
+- Misc
+   - https://www.camunda.com
